@@ -93,7 +93,7 @@ function checkMatch() {
   } else {
     lockBoard = true;
     setTimeout(function () {
-      card1.classList.remove('flipped');
+      card1.classList.remove('flipped'); 
       card2.classList.remove('flipped');
       flippedCards = [];
       lockBoard = false;
